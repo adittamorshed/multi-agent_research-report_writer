@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+streamlit
+python-dotenv
+duckduckgo-search
+fpdf2
+google-genai 
